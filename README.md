@@ -1,4 +1,18 @@
 # Negative Transfer Prevention in Vision-Language Models
+## 📖 Start Here — Complete Research Documentation
+
+New to this project? Start with the beginner-friendly workflow guide.
+
+**[Read the Complete Negative Transfer Prevention Workflow (PDF)](./docs/Negative_Transfer_Prevention_Workflow.pdf)**
+
+This guide explains the research objectives, reference papers,
+datasets, model architecture, adapter implementation,
+prevention methodology, experimental results, limitations,
+and future research plans.
+
+No prior knowledge of negative transfer is required.
+
+---
 
 **Project:** CSE499A Research Project  
 **Research Area:** Vision-Language Models, Transfer Learning, and Parameter-Efficient Fine-Tuning  
