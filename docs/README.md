@@ -1,24 +1,73 @@
 # Research Documentation
 
-This directory contains the documentation for our
-negative transfer prevention research in vision-language models.
+## Negative Transfer Prevention in Vision-Language Models
 
-## Complete Workflow Guide
+This directory contains the research documentation for our
+negative transfer prevention experiments using Qwen2.5-VL,
+LoRA, sparse expert selection and Activation-Guided
+Orthogonal (AGO) loss.
 
-[Read the Prevention Workflow PDF](./Negative_Transfer_Prevention_Workflow.pdf)
+## Recommended Reading Order
 
-The guide covers:
+### 1. Beginner-Friendly Workflow Guide
+
+[Read the Workflow Guide](./Negative_Transfer_Prevention_Workflow.pdf)
+
+Recommended for first-time readers.
+
+- Research motivation and fundamental concepts
+- Visual examples
+- Complete experimental workflow
+- Explanation of technical terminology
+
+### 2. Overall Research Documentation
+
+[Read Overall Documentation](./Prevention_Overall_Documentation.pdf)
 
 - Research objectives and background
-- Reference papers and methodology
-- Dataset preparation
-- Qwen and LoRA fine-tuning
-- Reference adapters
-- Sparse expert selection
-- Activation-Guided Orthogonal (AGO) loss
-- Experimental workflow
-- Diagnostic results and interpretation
-- Reproducibility instructions
-- Limitations and future research
+- Reference papers and datasets
+- Model and adapter architecture
+- Prevention methodology
+- Prediction and prevention integration plans
+- Research limitations and future directions
 
-The guide is designed for both beginners and experienced researchers.
+### 3. Experiment Steps
+
+[Read Experiment Steps](./Prevention_Experiment_Steps.pdf)
+
+- Experimental preparation
+- Baseline evaluation
+- Reference adapter construction
+- Independent fine-tuning conditions
+- AGO influence diagnostics
+- Experimental execution sequence
+
+### 4. Methodology and Results
+
+[Read Methodology and Results](./Prevention_Methodology_and_Results.pdf)
+
+- Mathematical formulations
+- Model configuration and hyperparameters
+- Sparse LoRA implementation
+- AGO loss calculation
+- Gradient and optimizer analysis
+- Experimental results and interpretation
+- Validation and reproducibility
+
+## Research Status
+
+The current work includes a completed pilot and AGO
+influence diagnostic experiment.
+
+The diagnostic confirms that AGO influences model
+parameter updates after training begins.
+
+Final prevention effectiveness, IIMM-based identification
+and selective pairwise AGO protection remain under
+investigation.
+
+## Repository Navigation
+
+- [Main Repository](../README.md)
+- [Experimental Notebooks](../notebooks/)
+- [Experimental Reports](../reports/)
