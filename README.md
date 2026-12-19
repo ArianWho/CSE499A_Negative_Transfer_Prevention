@@ -1,19 +1,25 @@
 # Negative Transfer Prevention in Vision-Language Models
-## 📖 Start Here — Complete Research Documentation
+## 📚 Research Documentation
 
-New to this project? Start with the beginner-friendly workflow guide.
+For a complete understanding of this research, follow
+the recommended reading order below.
 
-**[Read the Complete Negative Transfer Prevention Workflow (PDF)](./docs/Negative_Transfer_Prevention_Workflow.pdf)**
+| No. | Document | Description |
+|---|---|---|
+| 01 | [Beginner-Friendly Workflow](./docs/Negative_Transfer_Prevention_Workflow.pdf) | Fundamental concepts and complete workflow |
+| 02 | [Overall Documentation](./docs/Prevention_Overall_Documentation.pdf) | Research background, datasets, references and future plans |
+| 03 | [Experiment Steps](./docs/Prevention_Experiment_Steps.pdf) | Step-by-step experimental execution |
+| 04 | [Methodology and Results](./docs/Prevention_Methodology_and_Results.pdf) | Mathematical formulations, implementation and results |
 
-This guide explains the research objectives, reference papers,
-datasets, model architecture, adapter implementation,
-prevention methodology, experimental results, limitations,
-and future research plans.
+## 📂 Repository Resources
 
-No prior knowledge of negative transfer is required.
+| Resource | Description |
+|---|---|
+| [Documentation](./docs/) | Complete research documentation |
+| [Notebooks](./notebooks/) | Google Colab experiment notebooks |
+| [Reports](./reports/) | Experimental outputs and diagnostic results |
 
 ---
-
 **Project:** CSE499A Research Project  
 **Research Area:** Vision-Language Models, Transfer Learning, and Parameter-Efficient Fine-Tuning  
 **Base Model:** Qwen2.5-VL-3B-Instruct
